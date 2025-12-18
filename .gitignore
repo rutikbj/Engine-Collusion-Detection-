@@ -1,0 +1,58 @@
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Build folders
+# =========================
+Debug/
+Release/
+x64/
+x86/
+build/
+out/
+
+# =========================
+# Intermediate files
+# =========================
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.ipdb
+*.iobj
+*.tlog
+
+# =========================
+# Executables & libraries
+# =========================
+*.exe
+*.dll
+*.lib
+*.exp
+
+# =========================
+# Logs & temp
+# =========================
+*.log
+log.txt
+*.tmp
+
+# =========================
+# CMake (if used)
+# =========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.cmake
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db

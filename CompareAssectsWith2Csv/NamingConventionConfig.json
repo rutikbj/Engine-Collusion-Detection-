@@ -1,0 +1,18 @@
+{
+  "NamingConvention": {
+    "Components": [
+      {
+        "Name": "GameName",
+        "AllowedValues": [ "OBD", "RED" ]
+      },
+      {
+        "Name": "Theme",
+        "AllowedValues": [ "GEN", "HAV", "CIN" ]
+      },
+      {
+        "Name": "Variation",
+        "Required": true
+      }
+    ]
+  }
+}
